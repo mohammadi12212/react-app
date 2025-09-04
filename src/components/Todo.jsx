@@ -1,5 +1,5 @@
 import { useState } from "react";
-import DisplayTodo from "./DisplayTodo";
+import DisplayTodo from "./DisplayTodo";f
 export default function Todo() {
   const [todos, setTodos] = useState([]);
   const [todo, setTodo] = useState({ todo: "", completed: false });
@@ -34,10 +34,10 @@ export default function Todo() {
       {todos.map((item) => (
         <DisplayTodo
           todo={item.todo}
+          check={item.completed}
           key={item.todo}
           todos={todos}
           setTodos={setTodos}
-          check={item.completed}
         />
       ))}
       <div className="bg-gray-700 text-white absolute bottom-0 py-4 px-6 flex justify-between w-full">
