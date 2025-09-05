@@ -1,5 +1,5 @@
 import { useState } from "react";
-import DisplayTodo from "./DisplayTodo";f
+import DisplayTodo from "./DisplayTodo";
 export default function Todo() {
   const [todos, setTodos] = useState([]);
   const [todo, setTodo] = useState({ todo: "", completed: false });
