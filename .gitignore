@@ -12,9 +12,9 @@ src/main.jsx
 package.json
 vite.config.js
 dist
-components/Movie.jsx
 dist-ssr
 *.local
+eslint.config.js
 
 # Editor directories and files
 .vscode/*

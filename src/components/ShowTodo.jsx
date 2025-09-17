@@ -45,9 +45,7 @@ export default function ShowTodo({ list, setList, todo }) {
           </div>
         </div>
       )}
-
-      {/* modal delete */}
-      <div
+    <div
         className={` fixed ${
           isOpen ? "flex" : "hidden"
         } w-full h-screen top-0 left-0 bg-black/30 justify-center items-center`}
